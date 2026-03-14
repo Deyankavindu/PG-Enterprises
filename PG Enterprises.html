@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PG Enterprises | Premium Cleaning Products & Equipment Sri Lanka</title>
+<meta name="description" content="PG Enterprises – Sri Lanka's trusted supplier of cleaning products and household equipment. Sanitizers, detergents, mops, brooms & more. Islandwide delivery.">
+<meta name="keywords" content="cleaning products Sri Lanka, sanitizer Sri Lanka, detergent, dishwashing liquid, mops, brooms, cleaning equipment, PG Enterprises">
+<link rel="canonical" href="https://pgenterprises.lk/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#1B7A4B;
+    --green-light:#E8F5EE;
+    --green-mid:#2E9D62;
+    --blue:#1C5FA8;
+    --blue-light:#E6F0FB;
+    --teal:#0E8080;
+    --accent:#F4B942;
+    --text:#1A1F2E;
+    --text-muted:#5A6278;
+    --text-light:#8A93A8;
+    --bg:#FAFCFA;
+    --bg2:#F2F7F4;
+    --white:#FFFFFF;
+    --border:#DDE5DE;
+    --radius:12px;
+    --shadow:0 2px 24px rgba(27,122,75,0.08);
+    --shadow-lg:0 8px 48px rgba(27,122,75,0.13);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--text);background:var(--bg);line-height:1.6;}
+  img{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+
+  /* ── NAV ── */
+  nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(255,255,255,0.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:box-shadow .3s;}
+  nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,0.07);}
+  .nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px;}
+  .logo{display:flex;align-items:center;gap:10px;}
+  .logo-icon{width:38px;height:38px;background:var(--green);border-radius:9px;display:flex;align-items:center;justify-content:center;}
+  .logo-icon svg{fill:#fff;}
+  .logo-text{font-size:1.05rem;font-weight:800;letter-spacing:-.3px;color:var(--text);}
+  .logo-text span{color:var(--green);}
+  .nav-links{display:flex;align-items:center;gap:4px;}
+  .nav-links a{padding:6px 14px;border-radius:8px;font-size:.875rem;font-weight:500;color:var(--text-muted);transition:all .2s;}
+  .nav-links a:hover{background:var(--green-light);color:var(--green);}
+  .nav-links a.active{color:var(--green);font-weight:600;}
+  .nav-cta{background:var(--green);color:#fff!important;padding:8px 20px!important;border-radius:9px!important;}
+  .nav-cta:hover{background:var(--green-mid)!important;color:#fff!important;}
+  .nav-mobile-btn{display:none;background:none;border:none;cursor:pointer;padding:4px;}
+  .mobile-menu{display:none;position:fixed;inset:68px 0 0 0;background:#fff;z-index:998;padding:24px;flex-direction:column;gap:8px;overflow-y:auto;}
+  .mobile-menu.open{display:flex;}
+  .mobile-menu a{padding:12px 16px;border-radius:10px;font-weight:500;color:var(--text-muted);font-size:1rem;}
+  .mobile-menu a:hover{background:var(--green-light);color:var(--green);}
+
+  /* ── HERO ── */
+  .hero{min-height:100vh;display:flex;align-items:center;background:linear-gradient(135deg,#0D4A2C 0%,#1B7A4B 45%,#0E8080 100%);padding-top:68px;position:relative;overflow:hidden;}
+  .hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");}
+  .hero-inner{max-width:1200px;margin:0 auto;padding:80px 24px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;width:100%;}
+  .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.2);color:#fff;padding:6px 14px;border-radius:50px;font-size:.8rem;font-weight:600;letter-spacing:.5px;margin-bottom:20px;}
+  .hero-badge::before{content:'';width:8px;height:8px;background:#4FFFB0;border-radius:50%;animation:pulse 2s infinite;}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+  .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(2.4rem,5vw,3.6rem);color:#fff;line-height:1.1;letter-spacing:-.5px;margin-bottom:20px;}
+  .hero h1 em{font-style:italic;color:#A0F0C8;}
+  .hero p{color:rgba(255,255,255,0.8);font-size:1.1rem;line-height:1.7;margin-bottom:36px;max-width:480px;}
+  .hero-btns{display:flex;flex-wrap:wrap;gap:14px;}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:10px;font-weight:600;font-size:.95rem;transition:all .2s;cursor:pointer;border:none;}
+  .btn-white{background:#fff;color:var(--green);}
+  .btn-white:hover{background:#E8F5EE;transform:translateY(-1px);}
+  .btn-outline-white{background:transparent;border:2px solid rgba(255,255,255,0.4);color:#fff;}
+  .btn-outline-white:hover{background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.7);}
+  .btn-green{background:var(--green);color:#fff;}
+  .btn-green:hover{background:var(--green-mid);transform:translateY(-1px);box-shadow:0 4px 20px rgba(27,122,75,0.3);}
+  .btn-outline-green{background:transparent;border:2px solid var(--green);color:var(--green);}
+  .btn-outline-green:hover{background:var(--green-light);}
+  .hero-visual{position:relative;}
+  .hero-card-main{background:rgba(255,255,255,0.1);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.2);border-radius:20px;padding:28px;color:#fff;}
+  .hero-card-main h3{font-size:1.1rem;font-weight:700;margin-bottom:16px;}
+  .hero-product-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .hero-product-item{background:rgba(255,255,255,0.12);border-radius:12px;padding:14px;text-align:center;font-size:.8rem;font-weight:600;transition:all .2s;cursor:default;}
+  .hero-product-item:hover{background:rgba(255,255,255,0.2);}
+  .hero-product-item .icon{font-size:2rem;margin-bottom:8px;}
+  .hero-stat-row{display:flex;gap:12px;margin-top:12px;}
+  .hero-stat{flex:1;background:rgba(255,255,255,0.08);border-radius:10px;padding:12px;text-align:center;}
+  .hero-stat .num{font-size:1.5rem;font-weight:800;color:#A0F0C8;}
+  .hero-stat .lbl{font-size:.72rem;opacity:.8;margin-top:2px;}
+  .trust-bar{background:#fff;border-top:1px solid var(--border);}
+  .trust-inner{max-width:1200px;margin:0 auto;padding:20px 24px;display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;}
+  .trust-item{display:flex;align-items:center;gap:8px;color:var(--text-muted);font-size:.85rem;font-weight:600;}
+  .trust-icon{color:var(--green);font-size:1.1rem;}
+
+  /* ── SECTIONS ── */
+  section{padding:80px 0;}
+  .container{max-width:1200px;margin:0 auto;padding:0 24px;}
+  .section-label{display:inline-block;background:var(--green-light);color:var(--green);font-size:.78rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:5px 14px;border-radius:50px;margin-bottom:14px;}
+  .section-title{font-family:'DM Serif Display',serif;font-size:clamp(2rem,4vw,2.8rem);line-height:1.15;letter-spacing:-.3px;color:var(--text);margin-bottom:16px;}
+  .section-sub{color:var(--text-muted);font-size:1.05rem;line-height:1.7;max-width:600px;}
+
+  /* ── ABOUT ── */
+  .about{background:var(--white);}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+  .about-image-wrap{position:relative;}
+  .about-image{background:linear-gradient(135deg,var(--green-light) 0%,#C8EAD8 100%);border-radius:20px;height:460px;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;}
+  .about-image-inner{width:100%;height:100%;display:grid;grid-template-columns:1fr 1fr;gap:0;}
+  .ab-img-cell{display:flex;align-items:center;justify-content:center;font-size:4rem;background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,.05));position:relative;}
+  .ab-img-cell:first-child{border-right:1px solid rgba(255,255,255,.4);border-bottom:1px solid rgba(255,255,255,.4);}
+  .ab-img-cell:nth-child(2){border-bottom:1px solid rgba(255,255,255,.4);}
+  .ab-img-cell:nth-child(3){border-right:1px solid rgba(255,255,255,.4);}
+  .ab-badge{position:absolute;bottom:-16px;right:-16px;background:var(--green);color:#fff;border-radius:14px;padding:14px 20px;box-shadow:var(--shadow-lg);}
+  .ab-badge .num{font-size:1.8rem;font-weight:800;line-height:1;}
+  .ab-badge .lbl{font-size:.72rem;opacity:.85;}
+  .about-pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;}
+  .pill{background:var(--green-light);color:var(--green);padding:6px 14px;border-radius:50px;font-size:.82rem;font-weight:600;}
+  .about-features{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px;}
+  .about-feat{display:flex;align-items:flex-start;gap:12px;padding:16px;background:var(--bg2);border-radius:12px;}
+  .feat-icon{width:36px;height:36px;background:var(--green-light);border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1.1rem;}
+  .feat-text h4{font-size:.88rem;font-weight:700;margin-bottom:2px;}
+  .feat-text p{font-size:.8rem;color:var(--text-muted);line-height:1.5;}
+
+  /* ── PRODUCTS ── */
+  .products{background:var(--bg2);}
+  .products-header{text-align:center;margin-bottom:40px;}
+  .products-header .section-sub{margin:0 auto;}
+  .filter-tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:36px;}
+  .filter-tab{padding:8px 20px;border-radius:50px;border:1.5px solid var(--border);background:#fff;color:var(--text-muted);font-size:.875rem;font-weight:600;cursor:pointer;transition:all .2s;}
+  .filter-tab.active,.filter-tab:hover{background:var(--green);border-color:var(--green);color:#fff;}
+  .search-wrap{position:relative;max-width:380px;margin:0 auto 36px;}
+  .search-wrap input{width:100%;padding:11px 16px 11px 44px;border:1.5px solid var(--border);border-radius:50px;font-size:.9rem;outline:none;font-family:inherit;transition:border .2s;}
+  .search-wrap input:focus{border-color:var(--green);}
+  .search-icon{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--text-light);}
+  .products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;}
+  .product-card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--border);transition:all .25s;cursor:pointer;}
+  .product-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--green);}
+  .product-card.hidden{display:none;}
+  .product-img{height:180px;display:flex;align-items:center;justify-content:center;font-size:4.5rem;position:relative;overflow:hidden;}
+  .product-img-bg-green{background:linear-gradient(135deg,#E8F5EE,#C8EAD8);}
+  .product-img-bg-blue{background:linear-gradient(135deg,#E6F0FB,#C8D8F5);}
+  .product-img-bg-teal{background:linear-gradient(135deg,#E0F5F5,#B8E8E8);}
+  .product-img-bg-amber{background:linear-gradient(135deg,#FEF3E2,#FDDBA0);}
+  .product-cat-badge{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.9);color:var(--text-muted);font-size:.7rem;font-weight:700;padding:4px 10px;border-radius:50px;letter-spacing:.4px;text-transform:uppercase;}
+  .product-body{padding:16px;}
+  .product-body h3{font-size:.95rem;font-weight:700;margin-bottom:6px;}
+  .product-body p{font-size:.82rem;color:var(--text-muted);line-height:1.5;margin-bottom:12px;}
+  .product-footer{display:flex;align-items:center;justify-content:space-between;}
+  .product-price{font-size:.85rem;color:var(--text-muted);}
+  .product-price span{font-size:1.05rem;font-weight:700;color:var(--green);}
+  .product-btn{background:var(--green-light);color:var(--green);border:none;border-radius:8px;padding:7px 14px;font-size:.8rem;font-weight:700;cursor:pointer;transition:all .2s;font-family:inherit;}
+  .product-btn:hover{background:var(--green);color:#fff;}
+  /* Product Modal */
+  .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:9999;display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;pointer-events:none;transition:opacity .3s;}
+  .modal-overlay.open{opacity:1;pointer-events:all;}
+  .modal{background:#fff;border-radius:20px;max-width:520px;width:100%;padding:32px;position:relative;transform:scale(.95);transition:transform .3s;}
+  .modal-overlay.open .modal{transform:scale(1);}
+  .modal-close{position:absolute;top:16px;right:16px;background:var(--bg2);border:none;width:32px;height:32px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.1rem;transition:all .2s;}
+  .modal-close:hover{background:var(--border);}
+  .modal-img{height:160px;display:flex;align-items:center;justify-content:center;font-size:5rem;border-radius:14px;margin-bottom:20px;}
+  .modal-body h2{font-family:'DM Serif Display',serif;font-size:1.6rem;margin-bottom:8px;}
+  .modal-body p{color:var(--text-muted);margin-bottom:20px;line-height:1.6;}
+  .inquiry-form input,.inquiry-form textarea{width:100%;border:1.5px solid var(--border);border-radius:10px;padding:10px 14px;font-family:inherit;font-size:.9rem;outline:none;margin-bottom:12px;transition:border .2s;}
+  .inquiry-form input:focus,.inquiry-form textarea:focus{border-color:var(--green);}
+  .inquiry-form textarea{height:80px;resize:vertical;}
+  .form-error{color:#d32f2f;font-size:.78rem;margin-top:-8px;margin-bottom:8px;display:none;}
+  .form-success{background:#E8F5EE;color:var(--green);padding:12px;border-radius:8px;font-size:.85rem;font-weight:600;display:none;margin-top:8px;}
+
+  /* ── TESTIMONIALS ── */
+  .testimonials{background:#fff;}
+  .testi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin-top:48px;}
+  .testi-card{background:var(--bg2);border-radius:16px;padding:28px;border:1px solid var(--border);position:relative;}
+  .testi-card::before{content:'\201C';font-family:'DM Serif Display',serif;font-size:5rem;color:var(--green);opacity:.15;position:absolute;top:-8px;left:20px;line-height:1;}
+  .stars{color:#F4B942;font-size:1rem;margin-bottom:12px;letter-spacing:2px;}
+  .testi-text{font-size:.93rem;line-height:1.7;color:var(--text-muted);margin-bottom:20px;font-style:italic;}
+  .testi-author{display:flex;align-items:center;gap:12px;}
+  .testi-avatar{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;color:#fff;flex-shrink:0;}
+  .av-green{background:var(--green);}
+  .av-blue{background:var(--blue);}
+  .av-teal{background:var(--teal);}
+  .testi-name{font-weight:700;font-size:.9rem;}
+  .testi-role{font-size:.78rem;color:var(--text-light);}
+
+  /* ── BLOG / FAQ ── */
+  .blog{background:var(--bg2);}
+  .blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin-top:48px;}
+  .blog-card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--border);transition:all .2s;}
+  .blog-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+  .blog-img{height:160px;display:flex;align-items:center;justify-content:center;font-size:3.5rem;}
+  .blog-body{padding:20px;}
+  .blog-tag{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--green);margin-bottom:8px;}
+  .blog-body h3{font-size:1rem;font-weight:700;line-height:1.4;margin-bottom:8px;}
+  .blog-body p{font-size:.83rem;color:var(--text-muted);line-height:1.6;}
+  .blog-body .read-more{display:inline-flex;align-items:center;gap:4px;margin-top:12px;font-size:.82rem;font-weight:700;color:var(--green);}
+  .faq{background:#fff;}
+  .faq-list{max-width:760px;margin:0 auto;}
+  .faq-item{border-bottom:1px solid var(--border);}
+  .faq-q{width:100%;background:none;border:none;padding:20px 0;display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--text);text-align:left;}
+  .faq-q:hover{color:var(--green);}
+  .faq-icon{font-size:1.2rem;color:var(--green);transition:transform .3s;flex-shrink:0;}
+  .faq-item.open .faq-icon{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease;}
+  .faq-item.open .faq-a{max-height:200px;}
+  .faq-a p{padding:0 0 18px;color:var(--text-muted);font-size:.9rem;line-height:1.7;}
+
+  /* ── CONTACT ── */
+  .contact{background:var(--bg2);}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:start;}
+  .contact-info h3{font-family:'DM Serif Display',serif;font-size:1.8rem;margin-bottom:20px;}
+  .contact-detail{display:flex;align-items:flex-start;gap:14px;margin-bottom:20px;}
+  .contact-icon{width:44px;height:44px;background:var(--green-light);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;}
+  .contact-detail h4{font-weight:700;font-size:.9rem;margin-bottom:2px;}
+  .contact-detail p{font-size:.87rem;color:var(--text-muted);line-height:1.5;}
+  .map-placeholder{background:linear-gradient(135deg,var(--green-light),#C8EAD8);border-radius:14px;height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid var(--border);margin-top:24px;font-size:2.5rem;color:var(--green);}
+  .map-placeholder p{font-size:.85rem;color:var(--text-muted);margin-top:10px;font-weight:600;}
+  .map-placeholder a{font-size:.8rem;color:var(--green);margin-top:4px;font-weight:600;}
+  .contact-form-card{background:#fff;border-radius:20px;padding:36px;border:1px solid var(--border);box-shadow:var(--shadow);}
+  .contact-form-card h3{font-family:'DM Serif Display',serif;font-size:1.5rem;margin-bottom:24px;}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .form-group{margin-bottom:14px;}
+  .form-group label{display:block;font-size:.82rem;font-weight:600;color:var(--text-muted);margin-bottom:6px;}
+  .form-group input,.form-group select,.form-group textarea{width:100%;padding:11px 14px;border:1.5px solid var(--border);border-radius:10px;font-family:inherit;font-size:.9rem;outline:none;transition:border .2s;background:#fff;}
+  .form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--green);}
+  .form-group textarea{height:110px;resize:vertical;}
+  .newsletter{background:linear-gradient(135deg,var(--green) 0%,var(--teal) 100%);padding:60px 0;}
+  .newsletter-inner{text-align:center;max-width:560px;margin:0 auto;padding:0 24px;}
+  .newsletter-inner h2{font-family:'DM Serif Display',serif;font-size:2.2rem;color:#fff;margin-bottom:12px;}
+  .newsletter-inner p{color:rgba(255,255,255,.8);margin-bottom:28px;}
+  .newsletter-form{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;}
+  .newsletter-form input{flex:1;min-width:240px;padding:12px 18px;border-radius:10px;border:none;font-family:inherit;font-size:.9rem;outline:none;}
+  .newsletter-form button{background:#fff;color:var(--green);border:none;padding:12px 24px;border-radius:10px;font-weight:700;cursor:pointer;font-family:inherit;transition:all .2s;}
+  .newsletter-form button:hover{background:#E8F5EE;}
+
+  /* ── SOCIAL ── */
+  .social-strip{background:#fff;border-top:1px solid var(--border);padding:24px 0;}
+  .social-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;}
+  .social-btn{display:flex;align-items:center;gap:8px;padding:8px 18px;border-radius:50px;border:1.5px solid var(--border);font-size:.85rem;font-weight:600;color:var(--text-muted);transition:all .2s;}
+  .social-btn:hover{border-color:var(--green);color:var(--green);background:var(--green-light);}
+
+  /* ── FOOTER ── */
+  footer{background:#0D2B1A;color:rgba(255,255,255,.7);padding:48px 0 24px;}
+  .footer-inner{max-width:1200px;margin:0 auto;padding:0 24px;}
+  .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px;}
+  .footer-brand .logo-text{color:#fff;font-size:1.1rem;}
+  .footer-brand .logo-text span{color:#4FFFB0;}
+  .footer-brand p{font-size:.85rem;line-height:1.7;margin-top:14px;margin-bottom:20px;}
+  .footer-col h4{color:#fff;font-size:.9rem;font-weight:700;margin-bottom:16px;}
+  .footer-col ul li{margin-bottom:8px;}
+  .footer-col ul li a{font-size:.85rem;transition:color .2s;}
+  .footer-col ul li a:hover{color:#fff;}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:gap;gap:10px;font-size:.82rem;}
+  .ssl-badge{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.08);border-radius:50px;padding:4px 12px;font-size:.78rem;color:rgba(255,255,255,.6);}
+
+  /* ── BACK TO TOP ── */
+  #back-top{position:fixed;bottom:28px;right:28px;width:42px;height:42px;background:var(--green);color:#fff;border:none;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.1rem;opacity:0;transform:translateY(8px);transition:all .3s;z-index:900;box-shadow:0 4px 16px rgba(27,122,75,.35);}
+  #back-top.show{opacity:1;transform:translateY(0);}
+  #back-top:hover{background:var(--green-mid);}
+
+  /* ── RESPONSIVE ── */
+  @media(max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:40px;text-align:center;}
+    .hero p{margin:0 auto 36px;}
+    .hero-btns{justify-content:center;}
+    .about-grid{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:768px){
+    .nav-links{display:none;}
+    .nav-mobile-btn{display:flex;}
+    section{padding:60px 0;}
+    .form-row{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .about-features{grid-template-columns:1fr;}
+  }
+  @media(max-width:480px){
+    .hero-inner{padding:60px 24px;}
+    .hero-stat-row{flex-direction:column;}
+    .trust-inner{gap:20px;}
+    .footer-grid{grid-template-columns:1fr;}
+    .footer-bottom{flex-direction:column;text-align:center;}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">
+      <div class="logo-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H7l5-8v4h4l-5 8z"/></svg>
+      </div>
+      <div class="logo-text">PG <span>Enterprises</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#blog">Blog</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="nav-cta">Contact Us</a>
+    </div>
+    <button class="nav-mobile-btn" onclick="toggleMobile()" aria-label="Menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="closeMobile()">Home</a>
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#products" onclick="closeMobile()">Products</a>
+  <a href="#testimonials" onclick="closeMobile()">Reviews</a>
+  <a href="#blog" onclick="closeMobile()">Blog</a>
+  <a href="#faq" onclick="closeMobile()">FAQ</a>
+  <a href="#contact" onclick="closeMobile()" style="background:var(--green-light);color:var(--green);font-weight:700;">Contact Us</a>
+</div>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">🇱🇰 Sri Lanka's Trusted Cleaning Brand</div>
+      <h1>Clean Smarter.<br><em>Live Better.</em></h1>
+      <p>From powerful sanitizers to professional-grade brooms, PG Enterprises delivers premium cleaning products to homes and businesses across the island.</p>
+      <div class="hero-btns">
+        <a href="#products" class="btn btn-white">🛒 Shop Now</a>
+        <a href="#contact" class="btn btn-outline-white">📋 Request a Quote</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-main">
+        <h3>✨ Our Product Range</h3>
+        <div class="hero-product-grid">
+          <div class="hero-product-item"><div class="icon">🧴</div>Sanitizers &amp; Hand Wash</div>
+          <div class="hero-product-item"><div class="icon">🧺</div>Detergents &amp; Liquids</div>
+          <div class="hero-product-item"><div class="icon">🧹</div>Brooms &amp; Dustpans</div>
+          <div class="hero-product-item"><div class="icon">🪣</div>Mops &amp; Wipers</div>
+        </div>
+        <div class="hero-stat-row">
+          <div class="hero-stat"><div class="num">500+</div><div class="lbl">Happy Clients</div></div>
+          <div class="hero-stat"><div class="num">25+</div><div class="lbl">Product Types</div></div>
+          <div class="hero-stat"><div class="num">All</div><div class="lbl">Island Delivery</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-inner">
+    <div class="trust-item"><span class="trust-icon">✅</span> ISO Quality Assured</div>
+    <div class="trust-item"><span class="trust-icon">🚚</span> Islandwide Delivery</div>
+    <div class="trust-item"><span class="trust-icon">🏪</span> Wholesale Available</div>
+    <div class="trust-item"><span class="trust-icon">🔒</span> Secure &amp; Reliable</div>
+    <div class="trust-item"><span class="trust-icon">📞</span> 24/7 Support</div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrap">
+        <div class="about-image">
+          <div class="about-image-inner">
+            <div class="ab-img-cell">🏭</div>
+            <div class="ab-img-cell">🧪</div>
+            <div class="ab-img-cell">📦</div>
+            <div class="ab-img-cell">🚚</div>
+          </div>
+        </div>
+        <div class="ab-badge">
+          <div class="num">10+</div>
+          <div class="lbl">Years of Excellence</div>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-label">About Us</span>
+        <h2 class="section-title">Cleaning Sri Lanka, One Product at a Time</h2>
+        <div class="about-pills">
+          <span class="pill">Est. 2014</span>
+          <span class="pill">Colombo, Sri Lanka</span>
+          <span class="pill">ISO Certified</span>
+          <span class="pill">Islandwide</span>
+        </div>
+        <p class="section-sub">PG Enterprises was founded in 2014 with a simple mission: to make professional-grade cleaning accessible and affordable for every Sri Lankan household and business. Over the past decade, we've grown into a trusted name across the island.</p>
+        <br>
+        <p style="color:var(--text-muted);font-size:.93rem;line-height:1.7;">Our manufacturing facility in Colombo adheres to strict quality standards. Every product — from our gentle hand washes to our heavy-duty industrial detergents — is tested rigorously before reaching your hands.</p>
+        <div class="about-features">
+          <div class="about-feat">
+            <div class="feat-icon">🔬</div>
+            <div class="feat-text"><h4>Lab Tested</h4><p>Every batch tested for safety &amp; efficacy</p></div>
+          </div>
+          <div class="about-feat">
+            <div class="feat-icon">🌿</div>
+            <div class="feat-text"><h4>Eco Friendly</h4><p>Biodegradable formulas, low impact</p></div>
+          </div>
+          <div class="about-feat">
+            <div class="feat-icon">🏆</div>
+            <div class="feat-text"><h4>Award Winning</h4><p>SLSI certified quality products</p></div>
+          </div>
+          <div class="about-feat">
+            <div class="feat-icon">🤝</div>
+            <div class="feat-text"><h4>Trusted Partners</h4><p>500+ stores &amp; businesses nationwide</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="products">
+  <div class="container">
+    <div class="products-header">
+      <span class="section-label">Products</span>
+      <h2 class="section-title">Everything You Need to Clean</h2>
+      <p class="section-sub">Browse our full range of cleaning products and equipment. Filter by category to find exactly what you need.</p>
+    </div>
+    <div class="filter-tabs">
+      <button class="filter-tab active" onclick="filterProducts('all',this)">All Products</button>
+      <button class="filter-tab" onclick="filterProducts('sanitizer',this)">🧴 Sanitizers &amp; Hand Wash</button>
+      <button class="filter-tab" onclick="filterProducts('detergent',this)">🧺 Detergents</button>
+      <button class="filter-tab" onclick="filterProducts('dishwash',this)">🍽️ Dishwashing</button>
+      <button class="filter-tab" onclick="filterProducts('equipment',this)">🧹 Equipment</button>
+    </div>
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input type="text" placeholder="Search products…" id="productSearch" oninput="searchProducts(this.value)">
+    </div>
+    <div class="products-grid" id="productsGrid">
+      <!-- Sanitizers -->
+      <div class="product-card" data-cat="sanitizer" data-name="pg antibacterial hand sanitizer" onclick="openModal(this)">
+        <div class="product-img product-img-bg-green"><div class="product-cat-badge">Sanitizer</div>🧴</div>
+        <div class="product-body">
+          <h3>Antibacterial Hand Sanitizer</h3>
+          <p>70% alcohol formulation. Kills 99.9% of germs. Quick-drying, non-sticky. 500ml bottle.</p>
+          <div class="product-footer">
+            <div class="product-price">From <span>Rs. 350</span></div>
+            <button class="product-btn">Inquire</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-cat="sanitizer" data-name="pg gentle hand wash foam" onclick="openModal(this)">
+        <div class="product-img product-img-bg-blue"><div class="product-cat-badge">Hand Wash</div>🫧</div>
+        <div class="product-body">
+          <h3>Gentle Foam Hand Wash</h3>
+          <p>pH balanced, moisturizing formula with aloe vera. Suitable for sensitive skin. 250ml.</p>
+          <div class="product-footer">
+            <div class="product-price">From <span>Rs. 280</span></div>
+            <button class="product-btn">Inquire</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-cat="sanitizer" data-name="pg surface disinfectant spray" onclick="openModal(this)">
+        <div class="product-img product-img-bg-teal"><div class="product-cat-badge">Disinfectant</div>💧</div>
+        <div class="product-body">
+          <h3>Surface Disinfectant Spray</h3>
+          <p>Hospital-grade disinfectant for counters, handles, and hard surfaces. 1L trigger spray.</p>
+          <div class="product-footer">
+            <div class="product-price">From <span>Rs. 490</span></div>
+            <button class="product-btn">Inquire</button>
+          </div>
+        </div>
+      </div>
+      <!-- Detergents -->
+      <div class="product-card" data-cat="detergent" data-name="pg power detergent powder" onclick="openModal(this)">
+        <div class="product-img product-img-bg-amber"><div class="product-cat-badge">Detergent</div>🧺</div>
+        <div class="product-body">
+          <h3>Power Wash Detergent Powder</h3>
+          <p>Deep-cleaning formula for white and coloured fabrics. Works in all water temperatures. 1kg.</p>
+          <div class="product-footer">
+            <div class="product-price">From <span>Rs. 420</span></div>
+            <button class="product-btn">Inquire</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-cat="detergent" data-name="pg liquid laundry detergent" onclick="openModal(this)">
+        <div class="product-img product-img-bg-blue"><div class="product-cat-badge">Detergent</div>🫗</div>
+        <div class="product-body">
+          <h3>Liquid Laundry Detergent</h3>
+          <p>Concentrated liquid formula. Stain-fighting power with fresh fragrance. 2L economy pack.</p>
+          <div class="product-footer">
+            <div class="product-price">From <span>Rs. 680</span></div>
+            <button class="product-btn">Inquire</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-cat="detergent" data-name="pg fabric softener" onclick="openModal(this)">
+        <div class="product-img product-img-bg-green"><div class="product-cat-badge">Fabric Care</div>🌸</div>
+        <div class="product-body">
+          <h3>Jasmine Fabric Softener</h3>
+          <p>Leaves clothes soft, fresh, and static-free. Long-lasting jasmine fragrance. 1L bottle.</p>
+          <div class="product-footer">
+            <div class="product-price">From <span>Rs. 395</span></div>
+            <button class="product-btn">Inquire</button>
+          </div>
+        </div>
+      </div>
+      <!-- Dishwash -->
+      <div class="product-card" data-cat="dishwash" data-name="pg dish wash liquid lemon" onclick="openModal(this)">
+        <div class="product-img product-img-bg-amber"><div class="product-cat-badge">Dishwash</div>🍋</div>
+        <div class="product-body">
+          <h3>Lemon Dishwashing Liquid</h3>
+          <p>Ultra-concentrate cuts through grease fast. Gentle on hands. Lemon fresh scent. 500ml.</p>
+          <div class="product-footer">
+            <div class="product-price">From <span>Rs. 220</span></div>
+            <button class="product-btn">Inquire</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-cat="dishwash" data-name="pg dish wash bar" onclick="openModal(this)">
+        <div class="product-img product-img-bg-teal"><div class="product-cat-badge">Dishwash</div>🟩</div>
+        <div class="product-body">
+          <h3>Dishwash Bar Soap</h3>
+          <p>Traditional bar format with powerful degreasing action. Economical and long-lasting. 200g.</p>
+          <div class="product-footer">
+            <div class="product-price">From <span>Rs. 95</span></div>
+            <button class="product-btn">Inquire</button>
+          </div>
+        </div>
+      </div>
+      <!-- Equipment -->
+      <div class="product-card" data-cat="equipment" data-name="pg heavy duty broom" onclick="openModal(this)">
+        <div class="product-img product-img-bg-green"><div class="product-cat-badge">Equipment</div>🧹</div>
+        <div class="product-body">
+          <h3>Heavy-Duty Floor Broom</h3>
+          <p>Thick PVC bristles with ergonomic wooden handle. Ideal for indoor and outdoor use.</p>
+          <div class="product-footer">
+            <div class="product-price">From <span>Rs. 750</span></div>
+            <button class="product-btn">Inquire</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-cat="equipment" data-name="pg mop bucket set" onclick="openModal(this)">
+        <div class="product-img product-img-bg-blue"><div class="product-cat-badge">Equipment</div>🪣</div>
+        <div class="product-body">
+          <h3>Spin Mop &amp; Bucket Set</h3>
+          <p>360° spinning mop head with foot-pedal wringer bucket. Easy and efficient mopping.</p>
+          <div class="product-footer">
+            <div class="product-price">From <span>Rs. 2,850</span></div>
+            <button class="product-btn">Inquire</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-cat="equipment" data-name="pg dustpan brush set" onclick="openModal(this)">
+        <div class="product-img product-img-bg-amber"><div class="product-cat-badge">Equipment</div>🫙</div>
+        <div class="product-body">
+          <h3>Dustpan &amp; Brush Set</h3>
+          <p>Sturdy plastic dustpan with long-handled brush. Snap-lock storage design.</p>
+          <div class="product-footer">
+            <div class="product-price">From <span>Rs. 480</span></div>
+            <button class="product-btn">Inquire</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-cat="equipment" data-name="pg window wiper squeegee" onclick="openModal(this)">
+        <div class="product-img product-img-bg-teal"><div class="product-cat-badge">Equipment</div>🪟</div>
+        <div class="product-body">
+          <h3>Window Wiper &amp; Squeegee</h3>
+          <p>Dual-sided micro-fibre pad and rubber squeegee. Streak-free glass cleaning every time.</p>
+          <div class="product-footer">
+            <div class="product-price">From <span>Rs. 620</span></div>
+            <button class="product-btn">Inquire</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="noResults" style="display:none;text-align:center;padding:40px;color:var(--text-muted);">No products found. Try a different search term.</div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="testimonials">
+  <div class="container">
+    <div style="text-align:center;">
+      <span class="section-label">Testimonials</span>
+      <h2 class="section-title">What Our Customers Say</h2>
+      <p class="section-sub" style="margin:0 auto;">Real reviews from homeowners, shops and businesses who trust PG Enterprises every day.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"The antibacterial hand sanitizer is exactly what we needed for our restaurant. It dries instantly and doesn't leave that sticky residue. Staff love it!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar av-green">DW</div>
+          <div><div class="testi-name">Dilshan Wickramasinghe</div><div class="testi-role">Restaurant Owner, Colombo</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"I've been stocking PG cleaning products in my supermarket for 3 years. Customers keep asking for them specifically. Delivery is always on time — islandwide!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar av-blue">NP</div>
+          <div><div class="testi-name">Nirosha Perera</div><div class="testi-role">Supermarket Owner, Kandy</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"The spin mop set is brilliant! My floors have never been cleaner. The bucket wringer makes it so easy. Definitely recommend PG Enterprises to all my friends."</p>
+        <div class="testi-author">
+          <div class="testi-avatar av-teal">SM</div>
+          <div><div class="testi-name">Sithumi Mendis</div><div class="testi-role">Homeowner, Galle</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"We supply PG products to our hotel's housekeeping department. The quality is consistent and the bulk pricing is very competitive. Excellent customer service."</p>
+        <div class="testi-author">
+          <div class="testi-avatar av-green">RJ</div>
+          <div><div class="testi-name">Ruwan Jayawardena</div><div class="testi-role">Procurement Manager, Colombo Hotel</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"The lemon dishwashing liquid is so effective — a little goes a long way. My dishes come out spotless. Very affordable for daily use and smells great too!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar av-blue">AL</div>
+          <div><div class="testi-name">Amali Liyanage</div><div class="testi-role">Homeowner, Negombo</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"We've partnered with PG Enterprises for our office cleaning supplies. They offer a great range, competitive wholesale rates, and the team is always professional."</p>
+        <div class="testi-author">
+          <div class="testi-avatar av-teal">KF</div>
+          <div><div class="testi-name">Kavindra Fernando</div><div class="testi-role">Office Manager, Battaramulla</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog" class="blog">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;">
+      <div>
+        <span class="section-label">Cleaning Tips</span>
+        <h2 class="section-title">From Our Blog</h2>
+      </div>
+      <a href="#blog" class="btn btn-outline-green" style="font-size:.85rem;padding:10px 20px;">View All Posts →</a>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="blog-img product-img-bg-green">🧴</div>
+        <div class="blog-body">
+          <div class="blog-tag">Hygiene Tips</div>
+          <h3>The Right Way to Sanitize Your Kitchen Counters</h3>
+          <p>Learn the 5-step process professionals use to keep food-prep surfaces truly germ-free every day.</p>
+          <a href="#blog" class="read-more">Read More →</a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img product-img-bg-blue">🧹</div>
+        <div class="blog-body">
+          <div class="blog-tag">Equipment Guide</div>
+          <h3>Broom vs Vacuum: Which is Better for Sri Lankan Homes?</h3>
+          <p>We compare the pros and cons of traditional brooms and modern vacuums for tropical home environments.</p>
+          <a href="#blog" class="read-more">Read More →</a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img product-img-bg-amber">🌿</div>
+        <div class="blog-body">
+          <div class="blog-tag">Eco Living</div>
+          <h3>5 Ways to Make Your Cleaning Routine More Eco-Friendly</h3>
+          <p>Simple switches that reduce plastic waste and chemical runoff while still keeping your home spotless.</p>
+          <a href="#blog" class="read-more">Read More →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:48px;">
+      <span class="section-label">FAQ</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Do you offer islandwide delivery? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Yes! We deliver to all provinces in Sri Lanka. Orders are dispatched within 1–2 business days and delivered within 2–5 business days depending on your location. Colombo and surrounding areas typically receive next-day delivery.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Do you have wholesale or bulk pricing? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Absolutely. We offer special wholesale pricing for supermarkets, hotels, restaurants, and businesses that order in bulk. Contact us with your requirements and we'll send you a custom quote within 24 hours.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Are your cleaning products safe for children and pets? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Our domestic range (hand wash, fabric softener, dishwashing liquid) is formulated to be safe for households with children and pets when used as directed. All products carry SLSI certification and safety data sheets are available on request.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">How do I place an order or request a quote? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>You can use the contact form on this page, call us directly, or email info@pgenterprises.lk. For product-specific inquiries, click the "Inquire" button on any product card to send a targeted message.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">What is your return policy? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>We stand behind the quality of all our products. If you receive a damaged or defective item, contact us within 7 days of delivery and we'll arrange a replacement or refund. Please keep the original packaging for returns.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Are your products environmentally friendly? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>We're committed to sustainability. Our product range includes biodegradable formulas and we are progressively switching to recyclable packaging. We're working towards carbon-neutral manufacturing by 2026.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="container">
+    <div style="margin-bottom:48px;">
+      <span class="section-label">Contact Us</span>
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="section-sub">Whether you need a bulk quote, product information, or just have a question — we're here to help.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Our Details</h3>
+        <div class="contact-detail">
+          <div class="contact-icon">📍</div>
+          <div><h4>Address</h4><p>No. 42, Negombo Road,<br>Ja-Ela, Western Province,<br>Sri Lanka 11350</p></div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">📞</div>
+          <div><h4>Phone</h4><p>+94 11 234 5678<br>+94 77 123 4567 (WhatsApp)</p></div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">✉️</div>
+          <div><h4>Email</h4><p>info@pgenterprises.lk<br>sales@pgenterprises.lk</p></div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">🕐</div>
+          <div><h4>Business Hours</h4><p>Mon – Fri: 8:00 AM – 5:30 PM<br>Sat: 8:00 AM – 1:00 PM</p></div>
+        </div>
+        <div class="map-placeholder">
+          <span>🗺️</span>
+          <p>PG Enterprises, Ja-Ela</p>
+          <a href="https://maps.google.com/?q=Ja-Ela,Sri+Lanka" target="_blank" rel="noopener">Open in Google Maps →</a>
+        </div>
+      </div>
+      <div class="contact-form-card">
+        <h3>Send Us a Message</h3>
+        <form id="contactForm" onsubmit="submitContact(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name *</label>
+              <input type="text" id="cfFirstName" placeholder="Dilshan" required>
+              <div class="form-error" id="err-fname">Please enter your first name.</div>
+            </div>
+            <div class="form-group">
+              <label>Last Name *</label>
+              <input type="text" id="cfLastName" placeholder="Perera" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address *</label>
+            <input type="email" id="cfEmail" placeholder="dilshan@example.com" required>
+            <div class="form-error" id="err-email">Please enter a valid email address.</div>
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+94 77 123 4567">
+          </div>
+          <div class="form-group">
+            <label>Inquiry Type</label>
+            <select id="cfType">
+              <option value="">Select inquiry type…</option>
+              <option>Product Information</option>
+              <option>Request a Quote</option>
+              <option>Wholesale Inquiry</option>
+              <option>Delivery Query</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message *</label>
+            <textarea id="cfMessage" placeholder="Tell us about your requirements…" required></textarea>
+            <div class="form-error" id="err-msg">Please enter your message.</div>
+          </div>
+          <button type="submit" class="btn btn-green" style="width:100%;justify-content:center;">Send Message 📨</button>
+          <div class="form-success" id="contactSuccess">✅ Thank you! We'll get back to you within 24 hours.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<div class="newsletter">
+  <div class="newsletter-inner">
+    <h2>Stay in the Loop</h2>
+    <p>Subscribe for cleaning tips, exclusive offers, and new product launches from PG Enterprises.</p>
+    <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+      <input type="email" id="nlEmail" placeholder="Your email address" required>
+      <button type="submit">Subscribe →</button>
+    </form>
+    <div id="nlSuccess" style="color:#A0F0C8;font-size:.85rem;margin-top:14px;font-weight:600;display:none;">🎉 You're subscribed! Welcome to the PG family.</div>
+  </div>
+</div>
+
+<!-- SOCIAL -->
+<div class="social-strip">
+  <div class="social-inner">
+    <span style="font-size:.85rem;font-weight:600;color:var(--text-muted);">Follow us:</span>
+    <a href="#" class="social-btn">📘 Facebook</a>
+    <a href="#" class="social-btn">📸 Instagram</a>
+    <a href="#" class="social-btn">💬 WhatsApp</a>
+    <a href="#" class="social-btn">▶️ YouTube</a>
+    <a href="#" class="social-btn">in LinkedIn</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo"><div class="logo-icon"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H7l5-8v4h4l-5 8z"/></svg></div><div class="logo-text" style="color:#fff">PG <span>Enterprises</span></div></a>
+        <p>Sri Lanka's trusted supplier of premium cleaning products and household equipment since 2014. Quality you can count on, delivered islandwide.</p>
+        <div class="ssl-badge">🔒 SSL Secured Website</div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Hand Sanitizers</a></li>
+          <li><a href="#products">Hand Wash</a></li>
+          <li><a href="#products">Detergents</a></li>
+          <li><a href="#products">Dishwashing Liquids</a></li>
+          <li><a href="#products">Brooms &amp; Mops</a></li>
+          <li><a href="#products">Cleaning Equipment</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+94112345678">+94 11 234 5678</a></li>
+          <li><a href="mailto:info@pgenterprises.lk">info@pgenterprises.lk</a></li>
+          <li><a href="#contact">Send a Message</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <div style="margin-top:16px;font-size:.82rem;line-height:1.6;">No. 42, Negombo Road,<br>Ja-Ela, Western Province,<br>Sri Lanka 11350</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 PG Enterprises (Pvt) Ltd. All rights reserved.</span>
+      <span style="display:flex;gap:20px;flex-wrap:wrap;">
+        <a href="#" style="transition:color .2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color=''">Privacy Policy</a>
+        <a href="#" style="transition:color .2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color=''">Terms &amp; Conditions</a>
+        <a href="#" style="transition:color .2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color=''">Sitemap</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
+
+<!-- PRODUCT MODAL -->
+<div class="modal-overlay" id="productModal" onclick="closeModalIfOverlay(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-img product-img-bg-green" id="modalImg">🧴</div>
+    <div class="modal-body">
+      <h2 id="modalTitle">Product Name</h2>
+      <p id="modalDesc">Product description goes here.</p>
+      <div class="inquiry-form">
+        <input type="text" id="mqName" placeholder="Your Name *">
+        <div class="form-error" id="mqNameErr">Please enter your name.</div>
+        <input type="email" id="mqEmail" placeholder="Your Email *">
+        <div class="form-error" id="mqEmailErr">Please enter a valid email.</div>
+        <textarea id="mqMsg" placeholder="Your inquiry or quantity needed…"></textarea>
+        <button class="btn btn-green" style="width:100%;justify-content:center;" onclick="submitInquiry()">Send Inquiry 📨</button>
+        <div class="form-success" id="modalSuccess">✅ Inquiry sent! We'll be in touch soon.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ── NAV scroll ──
+window.addEventListener('scroll',()=>{
+  document.getElementById('navbar').classList.toggle('scrolled',scrollY>20);
+  document.getElementById('back-top').classList.toggle('show',scrollY>400);
+  const sections=['home','about','products','testimonials','blog','faq','contact'];
+  let current='home';
+  sections.forEach(id=>{
+    const el=document.getElementById(id);
+    if(el&&el.getBoundingClientRect().top<100)current=id;
+  });
+  document.querySelectorAll('.nav-links a').forEach(a=>{
+    a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+  });
+});
+
+// ── Mobile menu ──
+function toggleMobile(){document.getElementById('mobileMenu').classList.toggle('open');}
+function closeMobile(){document.getElementById('mobileMenu').classList.remove('open');}
+
+// ── Product filter ──
+function filterProducts(cat,btn){
+  document.querySelectorAll('.filter-tab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.product-card').forEach(c=>{
+    c.classList.toggle('hidden',cat!=='all'&&c.dataset.cat!==cat);
+  });
+  checkNoResults();
+}
+
+// ── Product search ──
+function searchProducts(q){
+  const term=q.toLowerCase().trim();
+  document.querySelectorAll('.product-card').forEach(c=>{
+    c.classList.toggle('hidden',!!term&&!c.dataset.name.includes(term));
+  });
+  checkNoResults();
+}
+
+function checkNoResults(){
+  const visible=[...document.querySelectorAll('.product-card')].filter(c=>!c.classList.contains('hidden'));
+  document.getElementById('noResults').style.display=visible.length?'none':'block';
+}
+
+// ── Modal ──
+let currentCard=null;
+function openModal(card){
+  currentCard=card;
+  const title=card.querySelector('h3').textContent;
+  const desc=card.querySelector('p').textContent;
+  const imgBg=[...card.querySelector('.product-img').classList].find(c=>c.startsWith('product-img-bg'));
+  const emoji=card.querySelector('.product-img').textContent.replace(/\s/g,'').replace(/[A-Za-z\-]+/g,'').trim();
+  document.getElementById('modalTitle').textContent=title;
+  document.getElementById('modalDesc').textContent=desc;
+  const mImg=document.getElementById('modalImg');
+  mImg.className='modal-img '+imgBg;
+  mImg.textContent=emoji||'🧴';
+  ['mqName','mqEmail','mqMsg'].forEach(id=>document.getElementById(id).value='');
+  ['mqNameErr','mqEmailErr','modalSuccess'].forEach(id=>document.getElementById(id).style.display='none');
+  document.getElementById('productModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeModal(){
+  document.getElementById('productModal').classList.remove('open');
+  document.body.style.overflow='';
+}
+function closeModalIfOverlay(e){if(e.target===e.currentTarget)closeModal();}
+
+function submitInquiry(){
+  let ok=true;
+  const name=document.getElementById('mqName').value.trim();
+  const email=document.getElementById('mqEmail').value.trim();
+  document.getElementById('mqNameErr').style.display=name?'none':'block';
+  document.getElementById('mqEmailErr').style.display=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)?'none':'block';
+  if(!name||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))ok=false;
+  if(ok){document.getElementById('modalSuccess').style.display='block';}
+}
+
+// ── FAQ ──
+function toggleFaq(btn){
+  const item=btn.closest('.faq-item');
+  const isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+  if(!isOpen)item.classList.add('open');
+}
+
+// ── Contact form ──
+function submitContact(e){
+  e.preventDefault();
+  let ok=true;
+  const fn=document.getElementById('cfFirstName').value.trim();
+  const em=document.getElementById('cfEmail').value.trim();
+  const ms=document.getElementById('cfMessage').value.trim();
+  document.getElementById('err-fname').style.display=fn?'none':'block';
+  document.getElementById('err-email').style.display=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)?'none':'block';
+  document.getElementById('err-msg').style.display=ms?'none':'block';
+  if(!fn||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)||!ms)ok=false;
+  if(ok){document.getElementById('contactSuccess').style.display='block';}
+}
+
+// ── Newsletter ──
+function subscribeNewsletter(e){
+  e.preventDefault();
+  const em=document.getElementById('nlEmail').value.trim();
+  if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){
+    document.getElementById('nlSuccess').style.display='block';
+    document.getElementById('nlEmail').value='';
+  }
+}
+</script>
+</body>
+</html>
+
+C:\Users\aa\AppData\Local\Programs\Microsoft VS Code\PG Enterprises.html
